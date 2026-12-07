@@ -57,3 +57,40 @@ envíatela por correo. La app te dice cuándo fue tu última copia.
 Las notificaciones del sistema avisan mientras la app sigue abierta en
 segundo plano. Para una alarma con la app cerrada, abre la tarea y usa
 "Agregar a Google Calendar" (eso sí necesita internet).
+
+
+5) NOVEDADES (diciembre 2026)
+-----------------------------
+- Saltar un día: en un hábito con racha, "Saltar hoy" guarda la racha sin
+  sumar puntos. En el detalle del hábito, "Tocar salta el día" sirve para
+  cualquier día pasado.
+- Pausa: Ajustes y datos > Pausa. Para vacaciones o si te enfermas (hasta
+  60 días). Los hábitos de Sí / No y de Cantidad, y las diarias, no pierden
+  la racha mientras dure. Los hábitos de evitar siguen contando.
+- ¿Qué días?: un hábito puede ser de cada día, de lunes a viernes, de días
+  concretos o de "N veces por semana". Los días que no tocan no rompen la
+  racha.
+- Responsabilidades que se repiten: en "Un día", elige "Se repite cada
+  semana / mes / año...". Al marcarla hecha se crea la siguiente; si la
+  desmarcas, la siguiente se quita.
+- Escribir rápido: al crear una responsabilidad puedes escribir, por ejemplo,
+  "Pagar la luz el 30 a las 3pm p4 #finanzas cada mes". La app entiende la
+  fecha (hoy, mañana, viernes, el 30, 3 de enero), la hora, la prioridad
+  (p1 a p5, o "urgente"), el tipo (#nombre) y si se repite, y lo muestra en
+  "Entendí:". Toca la x de una etiqueta si no la quieres. Lo que cambies a
+  mano manda.
+- Subtareas: dentro de una responsabilidad, "+ Agregar subtarea". En la lista se
+  ve "☑ 2/3".
+- Últimos 12 meses: el detalle de cada hábito muestra el año entero, con el
+  nombre de cada mes.
+- Nota del día: después de las 6 de la tarde, Hoy te pregunta cómo te fue
+  (del 1 al 10, ánimo y una nota). +5 puntos. Todo en Más > Nota del día.
+- Revisión de la semana: el domingo por la tarde (o lunes y martes) Hoy te
+  invita a revisar la semana: qué funcionó, qué cambiar y en qué enfocarte.
+  +20 puntos. En Más > Tu semana.
+- Copia de seguridad: si hace más de 7 días que no guardas una, Hoy te lo
+  recuerda ("Ahora no" lo pospone). Al empezar en un teléfono nuevo, "Ya
+  tengo una copia" trae tus datos.
+- Apariencia: Ajustes y datos > Apariencia. Tema automático, claro u oscuro,
+  y vista compacta para ver más en la pantalla.
+Tus datos anteriores no cambian: rachas y puntos quedan igual.
